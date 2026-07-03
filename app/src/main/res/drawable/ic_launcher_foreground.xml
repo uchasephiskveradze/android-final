@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Upper teeth arch -->
+    <path
+        android:fillColor="@color/tooth_white"
+        android:pathData="M30,44 L34,36 L42,34 L54,33 L66,34 L74,36 L78,44 L74,48 L66,46 L54,45 L42,46 L34,48 Z" />
+    <!-- Lower teeth arch -->
+    <path
+        android:fillColor="@color/tooth_white"
+        android:pathData="M30,64 L34,72 L42,74 L54,75 L66,74 L74,72 L78,64 L74,60 L66,62 L54,63 L42,62 L34,60 Z" />
+    <!-- Toothbrush handle -->
+    <path
+        android:fillColor="@color/brush_teal_light"
+        android:pathData="M62,52 L88,46 L90,50 L64,56 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M56,50 L62,48 L64,56 L58,58 Z" />
+</vector>
